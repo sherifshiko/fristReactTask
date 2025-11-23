@@ -1,0 +1,44 @@
+.btn-blue{
+  background-color: #2e186a !important;
+  padding: 15px 50px;
+  border: 0px;
+  box-shadow: 0px 16px 30px #171f7233;
+}
+
+h2,
+p{
+  color: #2e186a !important;
+}
+
+.fs-11{
+  font-size: 400%;
+}
+
+.btn-lighter{
+  background-color: white !important;
+  color: #171f72f1 !important;
+  font-weight: 700;
+  padding: 15px 50px;
+  border: 0px;
+  box-shadow: 0px 16px 30px #171f7233;
+}
+
+.btn-blue:hover,
+.btn-lighter:hover{
+  background-color: #ff825c !important;
+  color: white !important;
+  padding: 15px 50px;
+
+}
+
+.btn-blue,
+.nav-link,
+.btn-lighter {
+  transition: all .3s ease-in-out;
+}
+
+
+.nav-link:hover{
+  color:#ff825c !important ;
+  text-decoration: underline wavy;
+}
